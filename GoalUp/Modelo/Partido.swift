@@ -1,8 +1,8 @@
 //
-//  Partidos.swift
+//  Partido.swift
 //  GoalUp
 //
-//  Created by Pablo Domínguez Barbero on 01/06/2026.
+//  Created by Pablo on 02/06/2026.
 //
 
 import Foundation
@@ -17,10 +17,10 @@ class Partido {
     var estadio: String
     var fase: String
     var grupo: String
+    var fotoEquipoLocal: UIImage?
+    var fotoEquipoVisitante: UIImage?
     
-    init(equipoLocal: String, equipoVisitante: String,
-         fecha: String, hora: String, estadio: String,
-         fase: String, grupo: String) {
+    init(equipoLocal: String, equipoVisitante: String, fecha: String, hora: String, estadio: String, fase: String, grupo: String, fotoEquipoLocal: UIImage? = nil, fotoEquipoVisitante: UIImage? = nil) {
         self.equipoLocal = equipoLocal
         self.equipoVisitante = equipoVisitante
         self.fecha = fecha
@@ -28,5 +28,8 @@ class Partido {
         self.estadio = estadio
         self.fase = fase
         self.grupo = grupo
+        self.fotoEquipoLocal = fotoEquipoLocal
+        self.fotoEquipoVisitante = fotoEquipoVisitante
     }
+    
 }
